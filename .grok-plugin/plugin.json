@@ -1,0 +1,13 @@
+{
+  "name": "silt",
+  "version": "1.0.0",
+  "description": "Design on your Silt canvas from Grok: create and edit frames, bring in components from your codebase, and export images.",
+  "author": {
+    "name": "Silt",
+    "email": "support@silt.app",
+    "url": "https://github.com/Siltai"
+  },
+  "homepage": "https://silt.app",
+  "license": "MIT",
+  "keywords": ["silt", "silt canvas", "silt design", "silt mcp"]
+}

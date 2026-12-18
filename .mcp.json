@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "silt": {
+      "type": "http",
+      "url": "https://mcp.silt.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:SILT_CONNECTOR_KEY}"
+      }
+    }
+  }
+}
