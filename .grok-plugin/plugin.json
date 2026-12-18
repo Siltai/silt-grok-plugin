@@ -8,6 +8,8 @@
     "url": "https://github.com/Siltai"
   },
   "homepage": "https://silt.app",
+  "repository": "https://github.com/Siltai/silt-grok-plugin",
   "license": "MIT",
-  "keywords": ["silt", "silt canvas", "silt design", "silt mcp"]
+  "keywords": ["silt", "silt canvas", "silt design", "silt mcp"],
+  "logo": "assets/logo.png"
 }
